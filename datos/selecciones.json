@@ -1,7 +1,77 @@
 {
- "generado": "2026-12-15T11:10:12-03:00",
+ "generado": "2026-12-15T12:56:09-03:00",
  "aviso": "Precios leídos en Mercado Libre en la fecha de cada producto; pueden cambiar.",
  "selecciones": [
+  {
+   "id": "2026-12-15_02",
+   "fecha": "2026-12-15",
+   "fecha_texto": "15 de diciembre",
+   "titulo": "¿Cuál se vendió más?",
+   "palabra": "RANKING",
+   "redes": [
+    "facebook",
+    "instagram"
+   ],
+   "publicaciones": {
+    "facebook": [
+     "117339529642511_2040784196841877"
+    ],
+    "instagram": [
+     "Dg-Yg2yiNpY"
+    ]
+   },
+   "historias": {},
+   "productos": [
+    {
+     "clave": "MLA17840710",
+     "nombre": "Yogurtera Yelmo YG-1700",
+     "titulo": "Yogurtera Fabrica De Yogurt Yelmo Yg-1700 7 Jarros Tapas De Colores",
+     "categoria": "Electrodomésticos y Aires Ac.",
+     "datos": [
+      "Frascos de vidrio de 180 mL",
+      "Señal luminosa de funcionamiento"
+     ],
+     "precio": 32990,
+     "precio_anterior": 49999,
+     "descuento": 34,
+     "leido": "2026-12-15T14:22:41.047Z",
+     "enlace": "https://meli.la/1hLiKQS",
+     "foto": "img/MLA17840710.jpg"
+    },
+    {
+     "clave": "MLA75829122",
+     "nombre": "Balanza Inteligente Femmto BCS13",
+     "titulo": "Balanza Digital Inteligente Bluetooth App Femmto BCS13 para Baño Medidor de Grasa Corporal y Masa Muscular",
+     "categoria": "Salud y Equipamiento Médico",
+     "datos": [
+      "Hasta 180 kg, precisión de 100 g",
+      "Bluetooth para sincronizar con la app"
+     ],
+     "precio": 30999,
+     "precio_anterior": 53999,
+     "descuento": 42,
+     "leido": "2026-12-15T14:22:52.666Z",
+     "enlace": "https://meli.la/1YodvYj",
+     "foto": "img/MLA75829122.jpg"
+    },
+    {
+     "clave": "MLA62379457",
+     "nombre": "L'Oréal UV Defender FPS50+",
+     "titulo": "Protector Solar facial L'Oréal Paris UV Defender Aquafusion FPS50+, sin color x50ml",
+     "categoria": "Belleza y Cuidado Personal",
+     "datos": [
+      "Tono invisible",
+      "Resistente al agua"
+     ],
+     "precio": 19995,
+     "precio_anterior": 39990,
+     "descuento": 50,
+     "leido": "2026-12-15T14:23:02.878Z",
+     "enlace": "https://meli.la/1rMD7nF",
+     "foto": "img/MLA62379457.jpg"
+    }
+   ]
+  },
   {
    "id": "2026-12-14_01",
    "fecha": "2026-12-14",
