@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T12:56:09-03:00",
+ "generado": "2026-12-15T17:41:03-03:00",
  "aviso": "Precios leídos en Mercado Libre en la fecha de cada producto; pueden cambiar.",
  "selecciones": [
   {
@@ -10,7 +10,8 @@
    "palabra": "RANKING",
    "redes": [
     "facebook",
-    "instagram"
+    "instagram",
+    "tiktok"
    ],
    "publicaciones": {
     "facebook": [
@@ -18,6 +19,9 @@
     ],
     "instagram": [
      "Dg-Yg2yiNpY"
+    ],
+    "tiktok": [
+     "7719564009912962312"
     ]
    },
    "historias": {},
@@ -69,6 +73,62 @@
      "leido": "2026-12-15T14:23:02.878Z",
      "enlace": "https://meli.la/1rMD7nF",
      "foto": "img/MLA62379457.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15_01",
+   "fecha": "2026-12-15",
+   "fecha_texto": "15 de diciembre",
+   "titulo": "$ 23.500 o $ 56.999: ¿Vale la diferencia?",
+   "palabra": "AURIS",
+   "redes": [
+    "facebook",
+    "instagram",
+    "tiktok"
+   ],
+   "publicaciones": {
+    "facebook": [
+     "117339529642511_2041017810151849"
+    ],
+    "instagram": [
+     "Dg-5ISDGxlq"
+    ],
+    "tiktok": [
+     "7719630968952278290"
+    ]
+   },
+   "historias": {},
+   "productos": [
+    {
+     "clave": "MLA39962085",
+     "nombre": "Xiaomi Redmi Buds 6 Play",
+     "titulo": "Auriculares Xiaomi Redmi Buds 6 Play Inalámbricos Bluetooth",
+     "categoria": "Celulares y Teléfonos",
+     "datos": [
+      "Con micrófono incluido"
+     ],
+     "precio": 23500,
+     "precio_anterior": null,
+     "descuento": null,
+     "leido": "2026-12-15T14:21:58.002Z",
+     "enlace": "https://meli.la/1x6hVAN",
+     "foto": "img/MLA39962085.jpg"
+    },
+    {
+     "clave": "MLA38176139",
+     "nombre": "Anker Soundcore P30i",
+     "titulo": "Auriculares Inalámbricos Gamer Anker Soundcore P30i, Bluetooth 5.4 TWS, ANC Adaptativo 42dB, Graves Potentes, 45h Batería, Estuche 2 en 1 Soporte para Celular, IP54",
+     "categoria": "Electrónica, Audio y Video",
+     "datos": [
+      "Estuche que también es soporte"
+     ],
+     "precio": 56999,
+     "precio_anterior": 146990,
+     "descuento": 61,
+     "leido": "2026-12-15T14:22:30.142Z",
+     "enlace": "https://meli.la/2SujyKD",
+     "foto": "img/MLA38176139.jpg"
     }
    ]
   },
