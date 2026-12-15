@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precios Argentina · los productos de nuestras publicaciones</title>
+<meta name="description" content="Buscá la palabra que viste en nuestras publicaciones y encontrá los productos con su link de Mercado Libre.">
+<meta name="theme-color" content="#151515">
+<meta property="og:title" content="Precios Argentina · los productos de nuestras publicaciones">
+<meta property="og:description" content="Buscá la palabra que viste en nuestras publicaciones y encontrá los productos con su link de Mercado Libre.">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="cabecera"><div class="contenedor">
+<a class="logo" href="./" aria-label="Precios Argentina, inicio"><span class="etiqueta"><span class="lp">PRECIOS</span><span class="la">ARGENTINA</span></span></a>
+<nav class="redes" aria-label="Nuestras redes"><a href="https://www.instagram.com/precios.argentina/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/117339529642511" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@preciosargentina" target="_blank" rel="noopener">TikTok</a></nav>
+</div></header>
+<section class="portada"><div class="contenedor">
+<h1 class="negrita">Los productos de nuestras publicaciones</h1>
+<p>¿Viste una publicación nuestra? Escribí la palabra que aparece en ella o buscá el producto.</p>
+<form id="formulario" class="buscador" role="search">
+<label for="busqueda" class="oculto" hidden>Palabra o producto</label>
+<input id="busqueda" type="search" placeholder="Ej.: QUIERO, cortina, protector" autocomplete="off" enterkeyhint="search">
+<button type="submit">Buscar</button>
+</form>
+<p class="ayuda">También podés filtrar por categoría.</p>
+</div></section>
+<nav class="filtros" aria-label="Categorías"><div class="contenedor" id="filtros"></div></nav>
+<main class="contenedor">
+<p id="estado" class="estado" aria-live="polite"></p>
+<div id="resultados"></div>
+</main>
+<footer class="pie"><div class="contenedor">
+<nav class="redes" aria-label="Seguinos"><a href="https://www.instagram.com/precios.argentina/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/117339529642511" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@preciosargentina" target="_blank" rel="noopener">TikTok</a></nav>
+<p><strong>Publicidad:</strong> si comprás con nuestros links, Mercado Libre nos paga una comisión. A vos no te cuesta más.</p>
+<p>Comprás directo en Mercado Libre. Nunca te vamos a pedir pagos ni datos.</p>
+<p>Los precios son los que vimos en Mercado Libre en la fecha indicada y pueden cambiar.</p>
+<p><a href="privacidad.html">Política de privacidad</a> · <a href="eliminacion-de-datos.html">Eliminación de datos</a></p>
+<p>Precios Argentina no es Mercado Libre ni está asociado a sus vendedores.</p>
+</div></footer>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
