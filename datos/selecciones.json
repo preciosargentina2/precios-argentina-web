@@ -1,7 +1,74 @@
 {
- "generado": "2026-12-16T12:55:36-03:00",
+ "generado": "2026-12-16T12:56:23-03:00",
  "aviso": "Precios leídos en Mercado Libre en la fecha de cada producto; pueden cambiar.",
  "selecciones": [
+  {
+   "id": "2026-12-16_01",
+   "fecha": "2026-12-16",
+   "fecha_texto": "16 de diciembre",
+   "titulo": "3 problemas de todos los días con solución.",
+   "palabra": "RESUELTO",
+   "redes": [
+    "facebook",
+    "instagram",
+    "tiktok"
+   ],
+   "publicaciones": {
+    "facebook": [
+     "117339529642511_2041818220071808"
+    ],
+    "instagram": [
+     "DhA9R-eiF5z"
+    ],
+    "tiktok": [
+     "7719928546398850311"
+    ]
+   },
+   "historias": {},
+   "productos": [
+    {
+     "clave": "MLA1399965089",
+     "nombre": "Power bank Mixio 20000mah",
+     "titulo": "Power Bank Cargador Portatil 20000mah Carga Rapida Mixio",
+     "categoria": "Celulares y Teléfonos",
+     "datos": [],
+     "precio": 23000,
+     "precio_anterior": 49999,
+     "descuento": 53,
+     "leido": "2026-12-16T12:14:54.568Z",
+     "enlace": "https://meli.la/1ANoBwa",
+     "foto": "img/MLA1399965089.jpg"
+    },
+    {
+     "clave": "MLA37128396",
+     "nombre": "Inflador inalámbrico Gadnic",
+     "titulo": "Inflador Inalambrico Gadnic Portatil Compresor De Aire 2600 mAh Digital Recargable Con Auto Stop Luz Led Para Neumaticos",
+     "categoria": "Accesorios para Vehículos",
+     "datos": [
+      "Luz LED con modo SOS para emergencias"
+     ],
+     "precio": 79999,
+     "precio_anterior": 144999,
+     "descuento": 44,
+     "leido": "2026-12-16T12:14:09.961Z",
+     "enlace": "https://meli.la/1VnqRXB",
+     "foto": "img/MLA37128396.jpg"
+    },
+    {
+     "clave": "MLAU4856747645",
+     "nombre": "Botella térmica 800ml",
+     "titulo": "Botella Térmica 800ml Acero Inox 304 Antiderrame Doble Pico",
+     "categoria": "Deportes y Fitness",
+     "datos": [],
+     "precio": 26999,
+     "precio_anterior": 59999,
+     "descuento": 55,
+     "leido": "2026-12-16T12:14:00.015Z",
+     "enlace": "https://meli.la/2m4w9MN",
+     "foto": "img/MLAU4856747645.jpg"
+    }
+   ]
+  },
   {
    "id": "2026-12-15_02",
    "fecha": "2026-12-15",
