@@ -1,7 +1,48 @@
 {
- "generado": "2026-12-16T12:56:23-03:00",
+ "generado": "2026-12-16T17:42:55-03:00",
  "aviso": "Precios leídos en Mercado Libre en la fecha de cada producto; pueden cambiar.",
  "selecciones": [
+  {
+   "id": "2026-12-16_02",
+   "fecha": "2026-12-16",
+   "fecha_texto": "16 de diciembre",
+   "titulo": "Afeitarse sin cables.",
+   "palabra": "AFEITADA",
+   "redes": [
+    "facebook",
+    "instagram",
+    "tiktok"
+   ],
+   "publicaciones": {
+    "facebook": [
+     "117339529642511_2042047416715555"
+    ],
+    "instagram": [
+     "DhBd7FuiJmD"
+    ],
+    "tiktok": [
+     "7720002183814565128"
+    ]
+   },
+   "historias": {},
+   "productos": [
+    {
+     "clave": "MLA37255352",
+     "nombre": "Afeitadora VGR V-325",
+     "titulo": "Afeitadora Eléctrica Hombre Shaver VGR V-325 Recargable Inalámbrica Negro y azul",
+     "categoria": "Belleza y Cuidado Personal",
+     "datos": [
+      "Hasta 1 h de uso por carga"
+     ],
+     "precio": 43690,
+     "precio_anterior": 79580,
+     "descuento": 45,
+     "leido": "2026-12-16T12:13:52.184Z",
+     "enlace": "https://meli.la/2xdKwW6",
+     "foto": "img/MLA37255352.jpg"
+    }
+   ]
+  },
   {
    "id": "2026-12-16_01",
    "fecha": "2026-12-16",
