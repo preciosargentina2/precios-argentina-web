@@ -1,7 +1,48 @@
 {
- "generado": "2026-12-16T21:13:05-03:00",
+ "generado": "2026-12-17T11:43:29-03:00",
  "aviso": "Precios leídos en Mercado Libre en la fecha de cada producto; pueden cambiar.",
  "selecciones": [
+  {
+   "id": "2026-12-17_02",
+   "fecha": "2026-12-17",
+   "fecha_texto": "17 de diciembre",
+   "titulo": "Limpiá en una pasada.",
+   "palabra": "ASPIRADORA",
+   "redes": [
+    "facebook",
+    "instagram",
+    "tiktok"
+   ],
+   "publicaciones": {
+    "facebook": [
+     "1641336033813725"
+    ],
+    "instagram": [
+     "DhDZhghhffX"
+    ],
+    "tiktok": [
+     "7720280540951153941"
+    ]
+   },
+   "historias": {},
+   "productos": [
+    {
+     "clave": "MLA45758897",
+     "nombre": "Aspiradora Gadnic 2 en 1",
+     "titulo": "Aspiradora 2 En 1 Gadnic Vertical + De Mano 600W 15KPa Deposito 1L Filtro HEPA Lavable Cable 5m Tubo Metalico Extensible 220V",
+     "categoria": "Electrodomésticos y Aires Ac.",
+     "datos": [
+      "Cable de 5 metros de alcance"
+     ],
+     "precio": 62999,
+     "precio_anterior": 170749,
+     "descuento": 63,
+     "leido": "2026-12-17T11:58:33.841Z",
+     "enlace": "https://meli.la/1AqVeoM",
+     "foto": "img/MLA45758897.jpg"
+    }
+   ]
+  },
   {
    "id": "2026-12-16_02",
    "fecha": "2026-12-16",
@@ -15,13 +56,16 @@
    ],
    "publicaciones": {
     "facebook": [
-     "117339529642511_2042047416715555"
+     "117339529642511_2042047416715555",
+     "2433984080687936"
     ],
     "instagram": [
-     "DhBd7FuiJmD"
+     "DhBd7FuiJmD",
+     "DhBQH5OhNDS"
     ],
     "tiktok": [
-     "7720002183814565128"
+     "7720002183814565128",
+     "7719971309454740744"
     ]
    },
    "historias": {},
@@ -56,13 +100,16 @@
    ],
    "publicaciones": {
     "facebook": [
-     "117339529642511_2041818220071808"
+     "117339529642511_2041818220071808",
+     "1895058045253571"
     ],
     "instagram": [
-     "DhA9R-eiF5z"
+     "DhA9R-eiF5z",
+     "DhA0ul3p9pk"
     ],
     "tiktok": [
-     "7719928546398850311"
+     "7719928546398850311",
+     "7719909437602843924"
     ]
    },
    "historias": {
@@ -219,13 +266,16 @@
    ],
    "publicaciones": {
     "facebook": [
-     "117339529642511_2041017810151849"
+     "117339529642511_2041017810151849",
+     "1698551045400478"
     ],
     "instagram": [
-     "Dg-5ISDGxlq"
+     "Dg-5ISDGxlq",
+     "Dg_RfFcTrt5"
     ],
     "tiktok": [
-     "7719630968952278290"
+     "7719630968952278290",
+     "7719686412882152722"
     ]
    },
    "historias": {},
