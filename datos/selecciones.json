@@ -1,7 +1,63 @@
 {
- "generado": "2026-12-17T12:58:01-03:00",
+ "generado": "2026-12-17T15:42:57-03:00",
  "aviso": "Precios leídos en Mercado Libre en la fecha de cada producto; pueden cambiar.",
  "selecciones": [
+  {
+   "id": "2026-12-17_03",
+   "fecha": "2026-12-17",
+   "fecha_texto": "17 de diciembre",
+   "titulo": "$ 89.398 o $ 98.999: ¿Cuál te llevás?",
+   "palabra": "TALADRO",
+   "redes": [
+    "facebook",
+    "instagram",
+    "tiktok"
+   ],
+   "publicaciones": {
+    "facebook": [
+     "3762775763872980"
+    ],
+    "instagram": [
+     "DhD09qAQ15z"
+    ],
+    "tiktok": [
+     "7720342302970924340"
+    ]
+   },
+   "historias": {},
+   "productos": [
+    {
+     "clave": "MLAU4581502521",
+     "nombre": "Taladro Lusqtoff Brushless",
+     "titulo": "Taladro Percutor Atornillador Inalambrico Brushless Lusqtoff",
+     "categoria": "Herramientas",
+     "datos": [
+      "Viene con maletín"
+     ],
+     "precio": 98999,
+     "precio_anterior": 169999,
+     "descuento": 41,
+     "leido": "2026-12-17T11:59:19.545Z",
+     "enlace": "https://meli.la/1A4XsXE",
+     "foto": "img/MLAU4581502521.jpg"
+    },
+    {
+     "clave": "MLA60079446",
+     "nombre": "Taladro Goodyear 21v",
+     "titulo": "Taladro Percutor Inalambrico C/ Maletin Goodyear 21v 13mm + 2 Baterias Li-ion 1.5ah + Accesorios Negro 13mm",
+     "categoria": "Herramientas",
+     "datos": [
+      "Portabrocas de 13 mm"
+     ],
+     "precio": 89398,
+     "precio_anterior": 114614,
+     "descuento": 22,
+     "leido": "2026-12-17T11:59:37.546Z",
+     "enlace": "https://meli.la/2SByvym",
+     "foto": "img/MLA60079446.jpg"
+    }
+   ]
+  },
   {
    "id": "2026-12-17_02",
    "fecha": "2026-12-17",
