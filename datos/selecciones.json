@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:42:55-03:00",
+ "generado": "2026-12-16T21:13:05-03:00",
  "aviso": "Precios leídos en Mercado Libre en la fecha de cada producto; pueden cambiar.",
  "selecciones": [
   {
@@ -65,7 +65,18 @@
      "7719928546398850311"
     ]
    },
-   "historias": {},
+   "historias": {
+    "facebook": [
+     "1544126384254528",
+     "1526766189270194",
+     "2350460655750418"
+    ],
+    "instagram": [
+     "4053760559618223779",
+     "4053760559492418042",
+     "4053760618070065329"
+    ]
+   },
    "productos": [
     {
      "clave": "MLA1399965089",
